@@ -3,7 +3,7 @@
 This repository contains the full training pipeline used in the blog post **“MoE is Not a Star War”**.  
 The goal is simple: show that Mixture-of-Experts is not a magic trick reserved for big tech, but a practical tool you can train on a single GPU with a 0.6B model.
 
-> Full write-up: https://www.linkedin.com/pulse/moe-star-wars-battle-complete-handson-guide-sean-seon-yong-park-zwj5c/https://example.com/blog/moe-is-not-a-star-war
+> Full write-up: https://www.linkedin.com/pulse/moe-star-wars-battle-complete-handson-guide-sean-seon-yong-park-zwj5c
 
 ## What this repo provides
 
